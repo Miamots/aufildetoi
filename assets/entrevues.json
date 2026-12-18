@@ -1,0 +1,706 @@
+{
+  "schemaVersion": 1,
+  "interaction": "une question à la fois, réponse non obligatoire, sauvegarde explicite ; enfant = accompagnement adulte sans IA",
+  "items": [
+    {
+      "id": "ent-maman",
+      "title": "Maman se souvient",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "maman-01",
+          "text": "Quelle période aimerais-tu retrouver aujourd’hui?",
+          "canSkip": true
+        },
+        {
+          "id": "maman-02",
+          "text": "Quelle image te vient en premier?",
+          "canSkip": true
+        },
+        {
+          "id": "maman-03",
+          "text": "De quel petit détail te souviens-tu particulièrement?",
+          "canSkip": true
+        },
+        {
+          "id": "maman-04",
+          "text": "Qui était là, si tu t’en souviens?",
+          "canSkip": true
+        },
+        {
+          "id": "maman-05",
+          "text": "Qu’est-ce qui te touchait chez lui à ce moment-là?",
+          "canSkip": true
+        },
+        {
+          "id": "maman-06",
+          "text": "Y avait-il un rituel entre vous?",
+          "canSkip": true
+        },
+        {
+          "id": "maman-07",
+          "text": "As-tu une trace que tu voudrais associer?",
+          "canSkip": true
+        },
+        {
+          "id": "maman-08",
+          "text": "Qu’aimerais-tu garder de ce récit?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-papa",
+      "title": "Papa se souvient",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "papa-01",
+          "text": "Quelle scène te revient quand tu repenses à ses débuts?",
+          "canSkip": true
+        },
+        {
+          "id": "papa-02",
+          "text": "Qu’est-ce que tu aimais faire avec lui?",
+          "canSkip": true
+        },
+        {
+          "id": "papa-03",
+          "text": "Quel souvenir aimerais-tu raconter à ta façon?",
+          "canSkip": true
+        },
+        {
+          "id": "papa-04",
+          "text": "Quel moment drôle ou tendre te revient?",
+          "canSkip": true
+        },
+        {
+          "id": "papa-05",
+          "text": "Quelle découverte avez-vous faite ensemble?",
+          "canSkip": true
+        },
+        {
+          "id": "papa-06",
+          "text": "De quoi te souviens-tu que l’autre parent ne connaît peut-être pas?",
+          "canSkip": true
+        },
+        {
+          "id": "papa-07",
+          "text": "Un objet ou une photo te rappelle-t-il ce souvenir?",
+          "canSkip": true
+        },
+        {
+          "id": "papa-08",
+          "text": "Quel bout de cette période choisis-tu de garder?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-ensemble",
+      "title": "Nos souvenirs ensemble",
+      "audience": "duo",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "ensemble-01",
+          "text": "Quelle période vous donne envie de replonger dans vos souvenirs?",
+          "canSkip": true
+        },
+        {
+          "id": "ensemble-02",
+          "text": "Chacun à votre tour, quelle image vous vient?",
+          "canSkip": true
+        },
+        {
+          "id": "ensemble-03",
+          "text": "Quels détails vos deux récits ont-ils en commun?",
+          "canSkip": true
+        },
+        {
+          "id": "ensemble-04",
+          "text": "Quel détail l’autre te rappelle-t-il?",
+          "canSkip": true
+        },
+        {
+          "id": "ensemble-05",
+          "text": "Y a-t-il un moment qui vous faisait rire tous les deux?",
+          "canSkip": true
+        },
+        {
+          "id": "ensemble-06",
+          "text": "Quelle habitude aviez-vous à trois?",
+          "canSkip": true
+        },
+        {
+          "id": "ensemble-07",
+          "text": "Que souhaitez-vous garder séparément et qu’aimeriez-vous raconter ensemble?",
+          "canSkip": true
+        },
+        {
+          "id": "ensemble-08",
+          "text": "Souhaitez-vous ajouter une photo ou une vidéo?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-proche",
+      "title": "Raconte-moi, grand-parent ou proche",
+      "audience": "proche_adulte",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "proche-01",
+          "text": "Que te rappelles-tu de votre première rencontre?",
+          "canSkip": true
+        },
+        {
+          "id": "proche-02",
+          "text": "Qu’aimiez-vous faire ensemble?",
+          "canSkip": true
+        },
+        {
+          "id": "proche-03",
+          "text": "Quel petit moment t’a particulièrement touché?",
+          "canSkip": true
+        },
+        {
+          "id": "proche-04",
+          "text": "Y a-t-il une phrase de lui dont tu te souviens?",
+          "canSkip": true
+        },
+        {
+          "id": "proche-05",
+          "text": "As-tu une tradition ou une histoire à lui raconter?",
+          "canSkip": true
+        },
+        {
+          "id": "proche-06",
+          "text": "Comment as-tu vu vos liens évoluer?",
+          "canSkip": true
+        },
+        {
+          "id": "proche-07",
+          "text": "Y a-t-il un souvenir sans photo que tu aimerais conserver?",
+          "canSkip": true
+        },
+        {
+          "id": "proche-08",
+          "text": "Qu’aimerais-tu qu’il puisse réécouter plus tard?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-enfant",
+      "title": "Je raconte",
+      "audience": "enfant_accompagne",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "enfant-01",
+          "text": "Qu’est-ce que tu aimes faire en ce moment?",
+          "canSkip": true
+        },
+        {
+          "id": "enfant-02",
+          "text": "Qu’est-ce qui te fait rire?",
+          "canSkip": true
+        },
+        {
+          "id": "enfant-03",
+          "text": "Quel jeu aimerais-tu me montrer?",
+          "canSkip": true
+        },
+        {
+          "id": "enfant-04",
+          "text": "Est-ce qu’il y a quelque chose que tu aimerais apprendre?",
+          "canSkip": true
+        },
+        {
+          "id": "enfant-05",
+          "text": "Quel endroit aimes-tu beaucoup?",
+          "canSkip": true
+        },
+        {
+          "id": "enfant-06",
+          "text": "Veux-tu raconter un souvenir?",
+          "canSkip": true
+        },
+        {
+          "id": "enfant-07",
+          "text": "Quel dessin ou objet voudrais-tu nous montrer?",
+          "canSkip": true
+        },
+        {
+          "id": "enfant-08",
+          "text": "Est-ce qu’il y a quelque chose que tu veux garder pour toi?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-anniversaire_enfant",
+      "title": "Mon entrevue d’anniversaire",
+      "audience": "enfant_accompagne",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "anniversaire_enfant-01",
+          "text": "Si tu veux, dis ton prénom et ton âge.",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_enfant-02",
+          "text": "Qu’est-ce que tu aimes faire ces temps-ci?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_enfant-03",
+          "text": "Quel plat aimes-tu?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_enfant-04",
+          "text": "Quel livre, jeu ou chanson aimes-tu?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_enfant-05",
+          "text": "Qu’est-ce qui te rend fier ou fière?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_enfant-06",
+          "text": "Avec qui aimes-tu passer des moments?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_enfant-07",
+          "text": "Qu’est-ce que tu voudrais découvrir ensuite?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_enfant-08",
+          "text": "Qu’aimerais-tu dire à toi-même dans un an?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "annuel_facultatif"
+    },
+    {
+      "id": "ent-anniversaire_parent",
+      "title": "À travers tes années",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "anniversaire_parent-01",
+          "text": "Qu’est-ce qui caractérise son âge actuel?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_parent-02",
+          "text": "Qu’aime-t-il faire en ce moment?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_parent-03",
+          "text": "Quelle phrase ou manière de parler te revient?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_parent-04",
+          "text": "Quel moment de l’année t’a particulièrement marqué?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_parent-05",
+          "text": "Qu’est-ce qui a changé dans votre quotidien?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_parent-06",
+          "text": "Qu’est-ce qui te touche dans vos interactions?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_parent-07",
+          "text": "Quelle trace aimerais-tu ajouter?",
+          "canSkip": true
+        },
+        {
+          "id": "anniversaire_parent-08",
+          "text": "Que souhaites-tu lui dire avec tes propres mots?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "annuel_facultatif"
+    },
+    {
+      "id": "ent-journee",
+      "title": "Notre vie en ce moment",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "journee-01",
+          "text": "À quoi ressemble le réveil ces jours-ci?",
+          "canSkip": true
+        },
+        {
+          "id": "journee-02",
+          "text": "Quel est un rituel du matin?",
+          "canSkip": true
+        },
+        {
+          "id": "journee-03",
+          "text": "Qu’est-ce qui occupe la journée?",
+          "canSkip": true
+        },
+        {
+          "id": "journee-04",
+          "text": "Quel petit moment de transition te revient?",
+          "canSkip": true
+        },
+        {
+          "id": "journee-05",
+          "text": "De quoi discutez-vous au retour?",
+          "canSkip": true
+        },
+        {
+          "id": "journee-06",
+          "text": "Quels jeux ou activités rythment le soir?",
+          "canSkip": true
+        },
+        {
+          "id": "journee-07",
+          "text": "Comment se termine souvent la journée?",
+          "canSkip": true
+        },
+        {
+          "id": "journee-08",
+          "text": "Quel détail ordinaire aimerais-tu garder?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-avant",
+      "title": "Avant que tu arrives",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "avant-01",
+          "text": "À quoi ressemblait notre vie avant sa naissance?",
+          "canSkip": true
+        },
+        {
+          "id": "avant-02",
+          "text": "Quel était ton quotidien?",
+          "canSkip": true
+        },
+        {
+          "id": "avant-03",
+          "text": "Quel projet ou rêve avais-tu?",
+          "canSkip": true
+        },
+        {
+          "id": "avant-04",
+          "text": "Comment avez-vous vécu l’attente?",
+          "canSkip": true
+        },
+        {
+          "id": "avant-05",
+          "text": "Qu’est-ce qui vous faisait sourire en préparant son arrivée?",
+          "canSkip": true
+        },
+        {
+          "id": "avant-06",
+          "text": "Qu’est-ce que tu imaginais lui faire découvrir?",
+          "canSkip": true
+        },
+        {
+          "id": "avant-07",
+          "text": "Quel lieu ou objet est associé à cette période?",
+          "canSkip": true
+        },
+        {
+          "id": "avant-08",
+          "text": "Que veux-tu lui raconter de ces personnes que vous étiez?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-parents",
+      "title": "Devenir tes parents",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "parents-01",
+          "text": "Quel souvenir représente pour toi le fait de devenir parent?",
+          "canSkip": true
+        },
+        {
+          "id": "parents-02",
+          "text": "Qu’as-tu découvert sur toi-même?",
+          "canSkip": true
+        },
+        {
+          "id": "parents-03",
+          "text": "Qu’est-ce que l’enfant vous a appris?",
+          "canSkip": true
+        },
+        {
+          "id": "parents-04",
+          "text": "Quelle valeur guide votre quotidien?",
+          "canSkip": true
+        },
+        {
+          "id": "parents-05",
+          "text": "Quelle chose n’était pas comme prévu et mérite d’être racontée?",
+          "canSkip": true
+        },
+        {
+          "id": "parents-06",
+          "text": "Quel souvenir de l’autre parent te touche?",
+          "canSkip": true
+        },
+        {
+          "id": "parents-07",
+          "text": "Quelle transformation as-tu remarquée dans votre vie?",
+          "canSkip": true
+        },
+        {
+          "id": "parents-08",
+          "text": "Quel message veux-tu conserver avec tes mots?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-traces",
+      "title": "Une photo, une histoire",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "traces-01",
+          "text": "Qu’est-ce que tu remarques en regardant cette photo?",
+          "canSkip": true
+        },
+        {
+          "id": "traces-02",
+          "text": "Te souviens-tu de la période ou du lieu?",
+          "canSkip": true
+        },
+        {
+          "id": "traces-03",
+          "text": "Qui ou quoi était là selon ton souvenir?",
+          "canSkip": true
+        },
+        {
+          "id": "traces-04",
+          "text": "Que se passait-il avant ce moment?",
+          "canSkip": true
+        },
+        {
+          "id": "traces-05",
+          "text": "Quel détail la photo ne montre-t-elle pas?",
+          "canSkip": true
+        },
+        {
+          "id": "traces-06",
+          "text": "Un son ou une conversation te revient-il?",
+          "canSkip": true
+        },
+        {
+          "id": "traces-07",
+          "text": "Une autre trace pourrait-elle accompagner celle-ci?",
+          "canSkip": true
+        },
+        {
+          "id": "traces-08",
+          "text": "Que veux-tu inscrire sans supposer les détails oubliés?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-dernieres",
+      "title": "Il fut un temps…",
+      "audience": "parent",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "dernieres-01",
+          "text": "Quelle petite habitude du passé te revient?",
+          "canSkip": true
+        },
+        {
+          "id": "dernieres-02",
+          "text": "Comment se déroulait-elle?",
+          "canSkip": true
+        },
+        {
+          "id": "dernieres-03",
+          "text": "Qu’est-ce qui la rendait propre à votre famille?",
+          "canSkip": true
+        },
+        {
+          "id": "dernieres-04",
+          "text": "Que disait-il ou faisait-il à ce moment-là?",
+          "canSkip": true
+        },
+        {
+          "id": "dernieres-05",
+          "text": "Comment a-t-elle évolué, si tu t’en souviens?",
+          "canSkip": true
+        },
+        {
+          "id": "dernieres-06",
+          "text": "Peux-tu nommer une période sans fixer de date?",
+          "canSkip": true
+        },
+        {
+          "id": "dernieres-07",
+          "text": "Veux-tu associer une trace ou le raconter seulement?",
+          "canSkip": true
+        },
+        {
+          "id": "dernieres-08",
+          "text": "Quel aspect de ce moment aimerais-tu garder?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-futur",
+      "title": "À mon futur moi",
+      "audience": "enfant_accompagne",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "futur-01",
+          "text": "Quel souvenir voudrais-tu choisir pour plus tard?",
+          "canSkip": true
+        },
+        {
+          "id": "futur-02",
+          "text": "Qu’est-ce qui te plaît à cet âge?",
+          "canSkip": true
+        },
+        {
+          "id": "futur-03",
+          "text": "Qu’aimes-tu faire avec les gens que tu aimes?",
+          "canSkip": true
+        },
+        {
+          "id": "futur-04",
+          "text": "Quelle chose sais-tu faire et qui te fait plaisir?",
+          "canSkip": true
+        },
+        {
+          "id": "futur-05",
+          "text": "Qu’est-ce qui t’intrigue?",
+          "canSkip": true
+        },
+        {
+          "id": "futur-06",
+          "text": "Que veux-tu essayer un jour?",
+          "canSkip": true
+        },
+        {
+          "id": "futur-07",
+          "text": "Veux-tu faire un dessin ou un message?",
+          "canSkip": true
+        },
+        {
+          "id": "futur-08",
+          "text": "Veux-tu le conserver, ou préfères-tu le garder juste pour maintenant?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    },
+    {
+      "id": "ent-ado",
+      "title": "Mon histoire, à ma façon",
+      "audience": "enfant_accompagne",
+      "mode": "guide_manuel",
+      "questions": [
+        {
+          "id": "ado-01",
+          "text": "Quelle partie de ton histoire as-tu envie de raconter?",
+          "canSkip": true
+        },
+        {
+          "id": "ado-02",
+          "text": "Quelles activités ou idées comptent pour toi?",
+          "canSkip": true
+        },
+        {
+          "id": "ado-03",
+          "text": "Quel souvenir voudrais-tu choisir toi-même?",
+          "canSkip": true
+        },
+        {
+          "id": "ado-04",
+          "text": "Y a-t-il une chose que tu préfères ne pas enregistrer?",
+          "canSkip": true
+        },
+        {
+          "id": "ado-05",
+          "text": "Quelle découverte récente t’intéresse?",
+          "canSkip": true
+        },
+        {
+          "id": "ado-06",
+          "text": "Qu’aimerais-tu garder de cette période?",
+          "canSkip": true
+        },
+        {
+          "id": "ado-07",
+          "text": "À qui souhaites-tu rendre ces souvenirs accessibles, si quelqu’un?",
+          "canSkip": true
+        },
+        {
+          "id": "ado-08",
+          "text": "Veux-tu revoir ou supprimer une partie de ce que tu as dit?",
+          "canSkip": true
+        }
+      ],
+      "stopAnytime": true,
+      "suggestedRepeat": "libre"
+    }
+  ]
+}

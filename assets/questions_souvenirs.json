@@ -1,0 +1,3819 @@
+{
+  "schemaVersion": 1,
+  "templateVariables": {
+    "prenom": "prénom configuré, sinon « ton enfant »",
+    "autreParent": "nom choisi, sinon « l’autre parent »"
+  },
+  "items": [
+    {
+      "id": "q-001",
+      "question": "Quand as-tu senti que l'arrivée de {prenom} devenait concrète?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-002",
+      "question": "Qu'as-tu pensé quand tu as découvert que tu attendais un enfant?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-003",
+      "question": "Comment as-tu choisi à qui annoncer cette nouvelle?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-004",
+      "question": "Qu'est-ce qui t'a surpris pendant cette période?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-005",
+      "question": "Quelle image de l'avenir avais-tu en tête?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-006",
+      "question": "Un détail de la maison te rappelle-t-il cette attente?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-007",
+      "question": "Quel objet as-tu choisi spécialement?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-008",
+      "question": "Comment avez-vous discuté du prénom?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-009",
+      "question": "Quel souvenir de {autreParent} pendant la grossesse aimerais-tu garder?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-010",
+      "question": "Qu'est-ce qui t'a fait rire durant cette attente?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-011",
+      "question": "Un mot ou geste de quelqu'un t'est-il resté?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-012",
+      "question": "Qu'aimerais-tu raconter à {prenom} de votre vie avant lui?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-013",
+      "question": "Que rêvais-tu de lui faire découvrir?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-014",
+      "question": "De quoi te souviens-tu du tout dernier jour avant sa naissance?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "avant"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-015",
+      "question": "Qu'est-ce qui te revient de votre première rencontre?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-016",
+      "question": "Quel détail de son visage as-tu remarqué?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-017",
+      "question": "Qu'as-tu observé de {autreParent} à ce moment-là?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-018",
+      "question": "Quel était le premier son que tu as entendu de {prenom}?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-019",
+      "question": "De quelle photo te souviens-tu particulièrement?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-020",
+      "question": "Qu'as-tu ressenti en rentrant à la maison?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-021",
+      "question": "Quel souvenir gardes-tu de la première nuit ensemble?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-022",
+      "question": "Comment avez-vous annoncé son arrivée?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-023",
+      "question": "Quel vêtement ou couverture te rappelle cette journée?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-024",
+      "question": "Qui avez-vous rencontré dans les premiers jours?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-025",
+      "question": "Un geste de soutien t'est-il resté?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-026",
+      "question": "Qu'est-ce qui vous a fait sourire au début?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-027",
+      "question": "Quelle chose était différente de ce que tu avais imaginé?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-028",
+      "question": "Qu'aimerais-tu lui dire de sa naissance sans chercher à tout reconstruire?",
+      "themeIds": [
+        "attente"
+      ],
+      "periodHints": [
+        "naissance"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-029",
+      "question": "Qu'est-ce qui l'intéressait lorsqu'il découvrait un objet?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-030",
+      "question": "Comment aimait-il être porté?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-031",
+      "question": "Un de ses mouvements te faisait-il rire?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-032",
+      "question": "De quelle première exploration te souviens-tu?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-033",
+      "question": "Que regardait-il quand vous étiez dehors?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-034",
+      "question": "Quel jeu faisait-il avec ses mains?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-035",
+      "question": "Comment réagissait-il à une nouvelle texture?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-036",
+      "question": "Un premier déplacement te revient-il?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-037",
+      "question": "Où a-t-il commencé à explorer davantage?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-038",
+      "question": "Quel objet essayait-il d'attraper encore et encore?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-039",
+      "question": "Un moment de baignade t'est-il resté?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-040",
+      "question": "Comment manifestait-il sa joie avec son corps?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-041",
+      "question": "Quel souvenir de marche ou de déplacement aimerais-tu garder?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-042",
+      "question": "Qui se souvient d'une étape motrice autrement que toi?",
+      "themeIds": [
+        "corps"
+      ],
+      "periodHints": [
+        "bebe"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-043",
+      "question": "Quel mot de {prenom} t'a fait éclater de rire?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-044",
+      "question": "Un mot avait-il un sens très particulier chez vous?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-045",
+      "question": "Quel mot disait-il à sa manière?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-046",
+      "question": "Quel était un son qui le faisait réagir?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-047",
+      "question": "Quelle question a-t-il posée et qui t'a étonnée?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-048",
+      "question": "De quelle conversation dans l'auto te souviens-tu?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-049",
+      "question": "Quelle comptine vous chantiez-vous?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-050",
+      "question": "Quel jeu de mots aurait mérité d'être noté?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-051",
+      "question": "Qu'est-ce qu'il a raconté à un proche avec beaucoup d'enthousiasme?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-052",
+      "question": "Quelle histoire inventée t'a marquée?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-053",
+      "question": "De quelle expression de son âge actuel voudrais-tu garder la trace?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-054",
+      "question": "Un surnom venait-il de lui?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-055",
+      "question": "Quel mot a-t-il expliqué à sa façon?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-056",
+      "question": "De quelle phrase adressée à son papa te souviens-tu?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-057",
+      "question": "Une réponse de {prenom} à une question sérieuse t'a-t-elle fait réfléchir?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-058",
+      "question": "Qu'aimerais-tu lui réentendre dire dans dix ans?",
+      "themeIds": [
+        "langage"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-059",
+      "question": "Comment se déroulait une matinée ordinaire à cette période?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-060",
+      "question": "À quoi ressemblait sa routine du soir?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-061",
+      "question": "Quel objet était toujours à portée de main?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-062",
+      "question": "Que faisait-il en attendant le déjeuner?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-063",
+      "question": "Comment choisissait-il ses vêtements?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-064",
+      "question": "Quel petit bruit entendais-tu souvent dans la maison?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-065",
+      "question": "De quoi avait-il envie en rentrant à la maison?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-066",
+      "question": "Quelle place aimait-il occuper à table?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-067",
+      "question": "Un rituel avec le chat te revient-il?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-068",
+      "question": "Quelle activité vous retrouviez-vous à faire sans planifier?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-069",
+      "question": "Qu'est-ce qui rendait vos trajets particuliers?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-070",
+      "question": "Quel moment tranquille dans votre journée appréciais-tu?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-071",
+      "question": "Quelle odeur te rappelle cette période?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-072",
+      "question": "Comment se passait un dimanche normal?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-073",
+      "question": "Quelle petite habitude n'existe plus aujourd'hui?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-074",
+      "question": "Qu'aimerais-tu revoir d'une journée ordinaire d'il y a deux ans?",
+      "themeIds": [
+        "quotidien"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-075",
+      "question": "Quel aliment l'a particulièrement étonné la première fois?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-076",
+      "question": "Quelle collation lui rappelait un moment spécial?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-077",
+      "question": "Que choisissait-il s'il pouvait décider du repas?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-078",
+      "question": "Y avait-il une façon bien à lui de manger un aliment?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-079",
+      "question": "De quel repas ensemble te souviens-tu avec tendresse?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-080",
+      "question": "Quel plat demandait-il souvent?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-081",
+      "question": "Quelle recette aimez-vous préparer ensemble?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-082",
+      "question": "Que disait-il pour réclamer quelque chose à boire?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-083",
+      "question": "Quel repas en voyage a marqué votre famille?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-084",
+      "question": "Que choisissait-il au marché ou à l'épicerie?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-085",
+      "question": "Une photo de sourire avec ses premières dents te revient-elle?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-086",
+      "question": "Te souviens-tu d'un repas particulièrement drôle?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-087",
+      "question": "Quelle tradition de cuisine aimerais-tu lui transmettre?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-088",
+      "question": "Quel moment de cuisine avec un proche l'a marqué?",
+      "themeIds": [
+        "alimentation"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-089",
+      "question": "Qu'a-t-il voulu faire lui-même avec insistance?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-090",
+      "question": "Quel petit geste quotidien l'a rendu fier?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-091",
+      "question": "Quand a-t-il commencé à choisir quelque chose de la routine?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-092",
+      "question": "Comment aimait-il aider à la maison?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-093",
+      "question": "Quel moment lui as-tu laissé prendre son temps?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-094",
+      "question": "Quelle responsabilité choisit-il volontiers aujourd'hui?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-095",
+      "question": "Que fait-il pour prendre soin d'un objet aimé?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-096",
+      "question": "Quel petit truc a-t-il inventé pour s'organiser?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-097",
+      "question": "Dans quel lieu a-t-il demandé davantage d'autonomie?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-098",
+      "question": "Comment demande-t-il de l'aide?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-099",
+      "question": "Quelle tâche faisiez-vous souvent ensemble?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-100",
+      "question": "Qu'a-t-il appris d'un membre de la famille?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-101",
+      "question": "Quelle décision a-t-il prise qui vous a réjouis?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-102",
+      "question": "Quel geste de débrouillardise t'a fait sourire?",
+      "themeIds": [
+        "autonomie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-103",
+      "question": "Quels jeux pouvait-il refaire longtemps?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-104",
+      "question": "Quel objet sans fonction de jouet devenait un jeu?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-105",
+      "question": "Comment transformait-il une pièce en aventure?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-106",
+      "question": "Quel personnage aimait-il incarner?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-107",
+      "question": "Qu'a-t-il construit dont il était particulièrement fier?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-108",
+      "question": "À quoi ressemblait son coin préféré pour jouer?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-109",
+      "question": "Quel jeu partageait-il avec toi?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-110",
+      "question": "Quel jeu partageait-il avec {autreParent}?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-111",
+      "question": "Quel matériel aimait-il explorer?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-112",
+      "question": "Comment expliquait-il ses constructions?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-113",
+      "question": "Quel dessin a-t-il choisi de t'offrir?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-114",
+      "question": "Quelle règle de jeu a-t-il inventée?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-115",
+      "question": "Quel jeu de société a marqué une période?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-116",
+      "question": "Quelle musique accompagnait ses jeux?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-117",
+      "question": "Une activité que vous aimiez et que vous ne faites plus te revient-elle?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-118",
+      "question": "Quelle création aimerait-il commenter aujourd'hui?",
+      "themeIds": [
+        "jeu"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-119",
+      "question": "Quelle découverte l'a enthousiasmé récemment?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-120",
+      "question": "Quand a-t-il commencé à s'intéresser à un sujet inattendu?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-121",
+      "question": "Comment t'expliquait-il ce qu'il venait d'apprendre?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-122",
+      "question": "De quel dessin ou écrit gardes-tu une trace?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-123",
+      "question": "Quel livre réclamait-il pour apprendre quelque chose?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-124",
+      "question": "Quelle question sur les nombres l'a occupé?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-125",
+      "question": "Quelle découverte avez-vous faite à la bibliothèque?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-126",
+      "question": "Quelle chose a-t-il apprise en observant quelqu'un?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-127",
+      "question": "Quelle petite expérience vous a amusés?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-128",
+      "question": "Comment réagissait-il lorsqu'il trouvait sa propre solution?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-129",
+      "question": "Quel matériel l'a-t-il choisi pour explorer une idée?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-130",
+      "question": "À quel moment a-t-il voulu enseigner quelque chose à quelqu'un?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-131",
+      "question": "Qu'a-t-il raconté en revenant de la garderie ou de l'école?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-132",
+      "question": "Quel projet scolaire aimerait-il montrer plus tard?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-133",
+      "question": "Quel sujet a-t-il cherché à approfondir de lui-même?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-134",
+      "question": "Quelle fierté d'apprentissage a-t-il nommée, lui?",
+      "themeIds": [
+        "apprentissages"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-135",
+      "question": "Quel moment partagé avec {autreParent} veux-tu conserver?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-136",
+      "question": "Quelle expression de {prenom} entendais-tu souvent avec ses proches?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-137",
+      "question": "Qu'est-ce que grand-maman aime faire avec lui?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-138",
+      "question": "Quel souvenir grand-papa raconterait-il?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-139",
+      "question": "Comment accueille-t-il quelqu'un qu'il aime?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-140",
+      "question": "Quelle petite attention de sa part t'a touchée?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-141",
+      "question": "Quel événement familial a eu une saveur particulière avec lui?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-142",
+      "question": "Avec qui partageait-il un jeu particulier?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-143",
+      "question": "Qui lui a transmis une habitude?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-144",
+      "question": "Quelle relation a évolué au fil du temps?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-145",
+      "question": "Quel moment ensemble a transformé une journée ordinaire?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-146",
+      "question": "Qu'est-ce que vous riez souvent de raconter en famille?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-147",
+      "question": "Quel geste d'entraide te revient?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-148",
+      "question": "Quel ami est associé à un beau souvenir qu'il souhaite garder?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-149",
+      "question": "Quelle anecdote racontez-vous différemment, {autreParent} et toi?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-150",
+      "question": "Quel mot aimerais-tu demander à un proche de conserver?",
+      "themeIds": [
+        "famille"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-151",
+      "question": "Quel premier paysage l'a émerveillé?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-152",
+      "question": "Quel bruit de la nature a attiré son attention?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-153",
+      "question": "Quelle balade improvisée vous a marqués?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-154",
+      "question": "Quel endroit voulait-il revisiter?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-155",
+      "question": "Qu'a-t-il observé à travers une fenêtre pendant un voyage?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-156",
+      "question": "De quel petit incident amusant de vacances vous souvenez-vous?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-157",
+      "question": "Quel objet a-t-il ramassé dehors avec joie?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-158",
+      "question": "Quel trajet était déjà une aventure en soi?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-159",
+      "question": "Que disait-il en découvrant la mer, une rivière ou un lac?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-160",
+      "question": "Quelle activité de plein air vous a rapprochés?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-161",
+      "question": "Quel souvenir d'une journée de pluie te revient?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-162",
+      "question": "Quel lieu de votre région mérite une page?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-163",
+      "question": "Quel voyage aimerait-il raconter lui-même?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-164",
+      "question": "Quelle aventure a-t-il proposée?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-165",
+      "question": "Quel repas en plein air vous revient?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-166",
+      "question": "Quel souvenir de retour à la maison a suivi un voyage?",
+      "themeIds": [
+        "aventure"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-167",
+      "question": "Quand as-tu remarqué qu'il prenait plaisir à bouger d'une certaine façon?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-168",
+      "question": "Quel sport a-t-il voulu essayer spontanément?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-169",
+      "question": "Qu'as-tu observé lors d'une sortie à vélo?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-170",
+      "question": "Un souvenir de premiers tours sur la glace te revient-il?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-171",
+      "question": "Quelle fierté a-t-il ressentie dans l'eau?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-172",
+      "question": "Quel jeu de ballon a-t-il inventé?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-173",
+      "question": "Comment choisissait-il son équipement?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-174",
+      "question": "Quelle activité aime-t-il partager avec papa?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-175",
+      "question": "Quel terrain ou endroit était son préféré?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-176",
+      "question": "Quelle habileté t'a-t-il demandé de lui montrer?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-177",
+      "question": "Quel souvenir drôle de sport mériterait d'être raconté?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-178",
+      "question": "Qu'a-t-il dit après un défi qui lui tenait à cœur?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-179",
+      "question": "Quel instant a-t-il voulu filmer ou montrer à quelqu'un?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-180",
+      "question": "Quelle activité a changé au fil des ans?",
+      "themeIds": [
+        "sport"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-181",
+      "question": "Quelle ambiance te revient de son premier anniversaire?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-182",
+      "question": "A-t-il choisi un thème de fête qu'il adorait?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-183",
+      "question": "Qu'a-t-il pensé d'un cadeau inattendu?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-184",
+      "question": "Quelle décoration avez-vous fabriquée?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-185",
+      "question": "Un Noël a-t-il été particulièrement mémorable?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-186",
+      "question": "Qu'a-t-il dit devant les lumières ou les décorations?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-187",
+      "question": "Quel déguisement l'a rendu heureux?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-188",
+      "question": "Quelle tradition familiale voudriez-vous continuer?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-189",
+      "question": "Qu'avez-vous improvisé lors d'une fête?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-190",
+      "question": "Quel message d'un proche aimerais-tu conserver?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-191",
+      "question": "Quelle photo de table de fête raconte beaucoup?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-192",
+      "question": "Quelle activité d'anniversaire l'a fait rire?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-193",
+      "question": "Qu'a-t-il choisi pour la fête de quelqu'un d'autre?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-194",
+      "question": "Quel souvenir de fête est précieux sans aucune photo?",
+      "themeIds": [
+        "fetes"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-195",
+      "question": "Comment le décrirais-tu avec trois anecdotes plutôt qu'avec des adjectifs?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-196",
+      "question": "Qu'est-ce qui éveille sa curiosité en ce moment?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-197",
+      "question": "Quel endroit choisit-il s'il a du temps libre?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-198",
+      "question": "Comment manifeste-t-il son enthousiasme?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-199",
+      "question": "Qu'est-ce qu'il trouve très drôle?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-200",
+      "question": "Quel sujet pourrait-il expliquer longtemps?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-201",
+      "question": "Qu'aime-t-il dans ses moments à lui?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-202",
+      "question": "Quand as-tu découvert un intérêt nouveau chez lui?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-203",
+      "question": "Quelle réponse à une question t'a surprise?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-204",
+      "question": "Qu'est-ce qu'il aime partager avec les autres?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-205",
+      "question": "Quel rêve exprime-t-il aujourd'hui?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-206",
+      "question": "Quelle chose a changé et laquelle demeure?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-207",
+      "question": "Un choix personnel de {prenom} te revient-il?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-208",
+      "question": "Quelle qualité a-t-il lui-même nommée?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-209",
+      "question": "Quelle image de lui souhaites-tu garder de cet âge?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-210",
+      "question": "Quelle question aimerais-tu lui reposer dans un an?",
+      "themeIds": [
+        "identite"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-211",
+      "question": "Qu'est-ce que {prenom} t'a appris sur toi?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-212",
+      "question": "Quel moment t'a surprise dans le rôle de maman?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-213",
+      "question": "Quel moment de papa avec lui t'a émue?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-214",
+      "question": "Quel souvenir te rappelle que vous appreniez ensemble?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-215",
+      "question": "Quelle décision familiale avez-vous prise avec soin?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-216",
+      "question": "Quel petit geste de {autreParent} a compté à tes yeux?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-217",
+      "question": "Qu'est-ce que vous ne faisiez pas comme vous l'aviez imaginé?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-218",
+      "question": "Quelle valeur familiale avez-vous vue prendre forme dans le quotidien?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-219",
+      "question": "Qu'est-ce que tu aimerais raconter à ton toi d'avant la naissance?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-220",
+      "question": "Qu'est-ce qu'un proche vous a transmis?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-221",
+      "question": "Quel souvenir de vous trois te fait sourire?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-222",
+      "question": "Un défi traversé que vous souhaitez raconter à votre façon?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-223",
+      "question": "Quelle idée de l'enfance a changé pour toi?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-224",
+      "question": "De quoi êtes-vous reconnaissants en tant que famille?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-225",
+      "question": "Quelle chose ne croyais-tu pas que tu allais aimer autant?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-226",
+      "question": "Quel souvenir voudrais-tu que {prenom} connaisse de votre relation comme parents?",
+      "themeIds": [
+        "parents"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-227",
+      "question": "Quel son de sa petite enfance aimerais-tu réentendre?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-228",
+      "question": "Quel rire te revient précisément?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-229",
+      "question": "Quelle chanson correspond à une époque?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-230",
+      "question": "Quelle lumière ou saison te ramène à un souvenir?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-231",
+      "question": "Quel objet garderais-tu dans une boîte matérielle?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-232",
+      "question": "Quel dessin raconte bien son âge?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-233",
+      "question": "Que voudrait-il montrer de sa chambre aujourd'hui?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-234",
+      "question": "Quelle photo ordinaire dit beaucoup de son univers?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-235",
+      "question": "Quel tissu ou vêtement te rappelle un moment?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-236",
+      "question": "Quel mouvement de ses mains aimerais-tu garder en vidéo?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-237",
+      "question": "Quelle phrase aimerais-tu enregistrer de sa voix?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-238",
+      "question": "Quelle création veut-il conserver avec son explication?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-239",
+      "question": "Quel album photo te donne envie de raconter?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-240",
+      "question": "De quel instant sans image aimerais-tu garder les mots?",
+      "themeIds": [
+        "sensations"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-241",
+      "question": "Quelle transition vous a fait prendre conscience qu'il grandissait?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-242",
+      "question": "Quel endroit qu'il connaît bien va changer?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-243",
+      "question": "Quelle première décision importante a-t-il racontée?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-244",
+      "question": "Quelle aventure aimerait-il préparer lui-même?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-245",
+      "question": "Qu'est-ce qu'il souhaite garder privé à cette étape?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-246",
+      "question": "Quelle nouvelle responsabilité a-t-il choisie?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-247",
+      "question": "Quel projet aimerait-il terminer à sa manière?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-248",
+      "question": "Quel proche l'inspire aujourd'hui?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-249",
+      "question": "Quelle réalisation souhaiterait-il se raconter plus tard?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-250",
+      "question": "Quel ancien souvenir a-t-il choisi de revisiter?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-251",
+      "question": "Qu'a-t-il envie de transmettre à son futur lui?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-252",
+      "question": "Quel moment marque un changement dont il parle avec plaisir?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-253",
+      "question": "Quel rêve de demain vous partagez-vous?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    },
+    {
+      "id": "q-254",
+      "question": "Quelle tradition voudrait-il continuer?",
+      "themeIds": [
+        "vie"
+      ],
+      "periodHints": [
+        "tout"
+      ],
+      "audience": [
+        "parent",
+        "proche_adulte"
+      ],
+      "optional": true
+    }
+  ]
+}

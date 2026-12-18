@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "cap-ta-voix",
+      "title": "Ta voix",
+      "allowedMedia": [
+        "audio"
+      ],
+      "invitation": "Enregistrer une conversation libre, une phrase choisie ou une histoire racontée",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-ton-rire",
+      "title": "Ton rire",
+      "allowedMedia": [
+        "audio",
+        "video"
+      ],
+      "invitation": "Un fou rire que tu as envie de conserver",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-mots",
+      "title": "Tes mots",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Une expression ou un mot dit à ta manière",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-ton-ecriture",
+      "title": "Ton écriture",
+      "allowedMedia": [
+        "photo",
+        "document"
+      ],
+      "invitation": "Photographier ton prénom, ta signature ou un petit texte choisi",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-dessins",
+      "title": "Tes dessins",
+      "allowedMedia": [
+        "photo",
+        "audio"
+      ],
+      "invitation": "Choisir un dessin et expliquer ce qu'il représente",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-petites-mains",
+      "title": "Tes petites mains",
+      "allowedMedia": [
+        "photo"
+      ],
+      "invitation": "Empreinte dans un bricolage ou photo choisie, sans analyse biométrique",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-petites-habitudes",
+      "title": "Tes petites habitudes",
+      "allowedMedia": [
+        "texte",
+        "video"
+      ],
+      "invitation": "Décrire un rituel que tu aimes",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-chansons",
+      "title": "Tes chansons",
+      "allowedMedia": [
+        "audio",
+        "texte"
+      ],
+      "invitation": "Garder ta propre interprétation familiale si vous en avez le droit, ou noter ce que tu aimes",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-reves",
+      "title": "Tes rêves",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Raconter ce que tu aimerais découvrir ou devenir",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-ta-taille",
+      "title": "Ta taille",
+      "allowedMedia": [
+        "texte",
+        "photo"
+      ],
+      "invitation": "Note facultative avec unité, source et date, sans comparaison ni graphique normatif",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-ton-univers",
+      "title": "Ton univers",
+      "allowedMedia": [
+        "photo",
+        "video"
+      ],
+      "invitation": "Photographier tes objets ou un coin que tu choisis",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-jouets",
+      "title": "Tes jouets",
+      "allowedMedia": [
+        "photo",
+        "texte"
+      ],
+      "invitation": "Choisir quelques objets aimés et raconter pourquoi",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-livres",
+      "title": "Tes livres",
+      "allowedMedia": [
+        "texte",
+        "photo"
+      ],
+      "invitation": "Choisir des livres qui te plaisent et expliquer ton choix",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-jeux",
+      "title": "Tes jeux",
+      "allowedMedia": [
+        "video",
+        "texte"
+      ],
+      "invitation": "Expliquer ou montrer un jeu",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-projets",
+      "title": "Tes projets",
+      "allowedMedia": [
+        "photo",
+        "texte"
+      ],
+      "invitation": "Présenter une construction ou un projet",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-questions",
+      "title": "Tes questions",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Raconter une grande question sur le monde",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-connaissances",
+      "title": "Tes connaissances",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Expliquer un sujet qui te passionne",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-ton-plat-prefere",
+      "title": "Ton plat préféré",
+      "allowedMedia": [
+        "photo",
+        "texte"
+      ],
+      "invitation": "Nommer ou photographier un plat choisi",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-tes-lieux-preferes",
+      "title": "Tes lieux préférés",
+      "allowedMedia": [
+        "photo",
+        "texte"
+      ],
+      "invitation": "Nommer un type de lieu ou un endroit sans adresse précise",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-ton-portrait",
+      "title": "Ton portrait",
+      "allowedMedia": [
+        "photo",
+        "texte"
+      ],
+      "invitation": "Choisir une photo à conserver et un commentaire",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-une-journee-ordinaire",
+      "title": "Une journée ordinaire",
+      "allowedMedia": [
+        "texte",
+        "photo",
+        "audio",
+        "video"
+      ],
+      "invitation": "Quelques moments du matin au soir sans obligation d'horaire",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-un-souvenir-choisi-par-toi",
+      "title": "Un souvenir choisi par toi",
+      "allowedMedia": [
+        "texte",
+        "audio",
+        "photo"
+      ],
+      "invitation": "Choisir un souvenir et dire pourquoi tu veux le garder",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-ton-anniversaire",
+      "title": "Ton anniversaire",
+      "allowedMedia": [
+        "texte",
+        "audio",
+        "video"
+      ],
+      "invitation": "Répondre à l'entrevue récurrente si tu en as envie",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-une-histoire-inventee",
+      "title": "Une histoire inventée",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Inventer et raconter une histoire à ta façon",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-une-blague",
+      "title": "Une blague",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Raconter quelque chose qui te fait rire",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-un-geste-dont-tu-es-fier",
+      "title": "Un geste dont tu es fier",
+      "allowedMedia": [
+        "texte",
+        "video"
+      ],
+      "invitation": "Montrer ou raconter un moment de fierté",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-un-mot-de-maman",
+      "title": "Un mot de maman",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Des mots personnels originaux de maman",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-un-mot-de-papa",
+      "title": "Un mot de papa",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Des mots personnels originaux de papa",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-des-voix-de-proches",
+      "title": "Des voix de proches",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Des mots personnels de personnes qui le souhaitent",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-une-tradition",
+      "title": "Une tradition",
+      "allowedMedia": [
+        "texte",
+        "photo",
+        "video"
+      ],
+      "invitation": "Décrire ou montrer une tradition familiale choisie",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-un-objet-a-transmettre",
+      "title": "Un objet à transmettre",
+      "allowedMedia": [
+        "photo",
+        "texte"
+      ],
+      "invitation": "Photographier un objet symbolique et son histoire",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    },
+    {
+      "id": "cap-a-mon-futur-moi",
+      "title": "À mon futur moi",
+      "allowedMedia": [
+        "texte",
+        "audio"
+      ],
+      "invitation": "Une capsule dont tu choisis la destination et le partage",
+      "optional": true,
+      "repeatable": true,
+      "defaultVisibility": "private"
+    }
+  ]
+}

@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 1,
+  "selectionPolicy": "Suggestions seulement ; intersection pour période/format obligatoires, union des thèmes/types si présents ; validation manuelle ; permissions avant sélection ; jamais combler un chapitre vide.",
+  "items": [
+    {
+      "id": "liv-naissance",
+      "title": "Le livre de ta naissance",
+      "subtitle": "De l’attente à tes débuts",
+      "suggestedThemeIds": [
+        "attente"
+      ],
+      "suggestedKinds": [],
+      "suggestedPeriodHints": [
+        "avant",
+        "naissance",
+        "bebe"
+      ],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Avant toi",
+        "Notre rencontre",
+        "Les premières semaines",
+        "Ta première année"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-premieres",
+      "title": "Le livre de tes premières fois",
+      "subtitle": "Tes grandes et petites découvertes",
+      "suggestedThemeIds": [],
+      "suggestedKinds": [
+        "etape"
+      ],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Les premières fois"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-annees",
+      "title": "Au fil de tes années",
+      "subtitle": "Un chapitre pour chaque période",
+      "suggestedThemeIds": [],
+      "suggestedKinds": [],
+      "suggestedPeriodHints": [],
+      "order": "annee_age",
+      "chapterSuggestions": [],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-tes-mots",
+      "title": "Tes mots à toi",
+      "subtitle": "Expressions, discussions et réflexions",
+      "suggestedThemeIds": [
+        "langage"
+      ],
+      "suggestedKinds": [
+        "citation"
+      ],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Tes expressions",
+        "Tes grandes questions",
+        "Tes histoires"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-mes-mots",
+      "title": "Mes mots pour toi",
+      "subtitle": "Les textes et lettres de ceux qui t’aiment",
+      "suggestedThemeIds": [],
+      "suggestedKinds": [
+        "lettre"
+      ],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Les lettres"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-aventures",
+      "title": "Nos aventures",
+      "subtitle": "Voyages, sorties et plein air",
+      "suggestedThemeIds": [
+        "aventure",
+        "sport"
+      ],
+      "suggestedKinds": [],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Nos découvertes",
+        "Nos grandes escapades"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-toi",
+      "title": "Tout ce qui fait que tu es toi",
+      "subtitle": "Portraits et passions",
+      "suggestedThemeIds": [
+        "identite",
+        "jeu",
+        "apprentissages"
+      ],
+      "suggestedKinds": [
+        "portrait"
+      ],
+      "suggestedPeriodHints": [],
+      "order": "annee_age",
+      "chapterSuggestions": [
+        "Tes intérêts",
+        "Tes créations",
+        "Tes rêves"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-sons",
+      "title": "Le son de ton enfance",
+      "subtitle": "Voix, chansons, conversations",
+      "suggestedThemeIds": [
+        "sensations",
+        "langage"
+      ],
+      "suggestedKinds": [],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Ta voix",
+        "Nos histoires"
+      ],
+      "filter": {
+        "requiresAudio": true,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-quotidien",
+      "title": "Notre quotidien",
+      "subtitle": "Les moments que l’on vit sans y penser",
+      "suggestedThemeIds": [
+        "quotidien",
+        "famille"
+      ],
+      "suggestedKinds": [
+        "journee"
+      ],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Nos rituels",
+        "Une journée dans ta vie"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-dernieres",
+      "title": "Il fut un temps…",
+      "subtitle": "Les petites choses qui changent",
+      "suggestedThemeIds": [],
+      "suggestedKinds": [
+        "derniere_fois"
+      ],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Les habitudes d’autrefois"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-voix",
+      "title": "À plusieurs voix",
+      "subtitle": "Les regards de ceux qui t’aiment",
+      "suggestedThemeIds": [
+        "parents",
+        "famille"
+      ],
+      "suggestedKinds": [],
+      "suggestedPeriodHints": [],
+      "order": "regard_croise",
+      "chapterSuggestions": [
+        "Maman",
+        "Papa",
+        "Les proches",
+        "Toi"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": true
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-capsules",
+      "title": "Les capsules du temps",
+      "subtitle": "Des instantanés à travers les âges",
+      "suggestedThemeIds": [],
+      "suggestedKinds": [
+        "capsule",
+        "creation"
+      ],
+      "suggestedPeriodHints": [],
+      "order": "annee_age",
+      "chapterSuggestions": [
+        "Nos capsules"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    },
+    {
+      "id": "liv-parents",
+      "title": "Devenir tes parents",
+      "subtitle": "Notre histoire en t’accompagnant",
+      "suggestedThemeIds": [
+        "parents"
+      ],
+      "suggestedKinds": [],
+      "suggestedPeriodHints": [],
+      "order": "chronologique",
+      "chapterSuggestions": [
+        "Avant toi",
+        "Apprendre ensemble"
+      ],
+      "filter": {
+        "requiresAudio": false,
+        "requiresMultipleContributors": false
+      },
+      "manualSelection": true
+    }
+  ]
+}

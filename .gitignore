@@ -1,0 +1,7 @@
+node_modules/
+*.zip
+*Sauvegarde*.json
+*Sauvegarde*.JSON
+*sauvegarde*.json
+*archive*.json
+.DS_Store

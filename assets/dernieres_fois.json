@@ -1,0 +1,1715 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "df-le-temps-ou-il-dormait-dans-sa-bassinette",
+      "title": "Le temps où il dormait dans sa bassinette",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-demandait-une-chanson-au-coucher",
+      "title": "Le temps où il demandait une chanson au coucher",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-se-faisait-bercer-avant-de-dormir",
+      "title": "Le temps où il se faisait bercer avant de dormir",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-s-endormait-dans-les-bras",
+      "title": "Le temps où il s'endormait dans les bras",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-faisait-une-sieste-dans-la-poussette",
+      "title": "Le temps où il faisait une sieste dans la poussette",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-venait-se-glisser-dans-notre-lit",
+      "title": "Le temps où il venait se glisser dans notre lit",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-gardait-son-doudou-partout",
+      "title": "Le temps où il gardait son doudou partout",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-utilisait-sa-suce",
+      "title": "Le temps où il utilisait sa suce",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-se-reveillait-avec-son-petit-rituel",
+      "title": "Le temps où il se réveillait avec son petit rituel",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-nous-le-portions-pour-les-promenades",
+      "title": "Le temps où nous le portions pour les promenades",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-voulait-qu-on-le-prenne-dans-nos-bras-en-rentrant",
+      "title": "Le temps où il voulait qu'on le prenne dans nos bras en rentrant",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-son-bain-se-faisait-dans-une-petite-baignoire",
+      "title": "Le temps où son bain se faisait dans une petite baignoire",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-l-on-preparait-tout-son-sac",
+      "title": "Le temps où l'on préparait tout son sac",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-chantait-en-se-preparant",
+      "title": "Le temps où il chantait en se préparant",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-mangeait-a-sa-petite-chaise",
+      "title": "Le temps où il mangeait à sa petite chaise",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-reclamait-toujours-la-meme-histoire",
+      "title": "Le temps où il réclamait toujours la même histoire",
+      "themeIds": [
+        "quotidien"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-mot-qu-il-prononcait-a-sa-facon",
+      "title": "Un mot qu'il prononçait à sa façon",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-surnom-qu-il-ne-dit-plus",
+      "title": "Un surnom qu'il ne dit plus",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-expression-qui-appartenait-a-une-periode",
+      "title": "Une expression qui appartenait à une période",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-la-chanson-dont-il-changeait-les-paroles",
+      "title": "La chanson dont il changeait les paroles",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-bruit-qu-il-imitait-souvent",
+      "title": "Un bruit qu'il imitait souvent",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-phrase-qu-il-repetait",
+      "title": "Une phrase qu'il répétait",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-posait-toujours-la-meme-question",
+      "title": "Le temps où il posait toujours la même question",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-demandait-la-definition-de-chaque-mot",
+      "title": "Le temps où il demandait la définition de chaque mot",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-nom-qu-il-donnait-a-un-objet",
+      "title": "Un nom qu'il donnait à un objet",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-mot-qu-il-a-remplace-en-grandissant",
+      "title": "Un mot qu'il a remplacé en grandissant",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-histoire-qu-il-racontait-de-la-meme-maniere",
+      "title": "Une histoire qu'il racontait de la même manière",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-facon-de-dire-bonjour",
+      "title": "Une façon de dire bonjour",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-facon-de-dire-bonne-nuit",
+      "title": "Une façon de dire bonne nuit",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-petite-voix-dont-on-se-rappelle",
+      "title": "Une petite voix dont on se rappelle",
+      "themeIds": [
+        "langage"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-avancait-a-quatre-pattes",
+      "title": "Le temps où il avançait à quatre pattes",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-cherchait-notre-main-pour-marcher",
+      "title": "Le temps où il cherchait notre main pour marcher",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-facon-de-courir-lorsqu-il-etait-plus-petit",
+      "title": "Une façon de courir lorsqu'il était plus petit",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-nous-demandait-de-le-faire-tourner",
+      "title": "Le temps où il nous demandait de le faire tourner",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-se-hissait-sur-un-meuble",
+      "title": "Le temps où il se hissait sur un meuble",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-utilisait-un-petit-velo",
+      "title": "Le temps où il utilisait un petit vélo",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-patinait-avec-un-tuteur",
+      "title": "Le temps où il patinait avec un tuteur",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-dernier-vetement-devenu-trop-petit-dont-on-se-souvient",
+      "title": "Le dernier vêtement devenu trop petit dont on se souvient",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-grimpait-sur-nos-genoux",
+      "title": "Le temps où il grimpait sur nos genoux",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-se-balancait-a-notre-rythme",
+      "title": "Le temps où il se balançait à notre rythme",
+      "themeIds": [
+        "corps"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-peluche-qu-il-apportait-partout",
+      "title": "Une peluche qu'il apportait partout",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-jeu-qu-il-voulait-refaire-chaque-jour",
+      "title": "Un jeu qu'il voulait refaire chaque jour",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-serie-de-constructions-qu-il-aimait",
+      "title": "Une série de constructions qu'il aimait",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-deguisement-qu-il-portait-souvent",
+      "title": "Un déguisement qu'il portait souvent",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-passion-remplacee-par-une-autre",
+      "title": "Une passion remplacée par une autre",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-livre-qu-il-connaissait-par-cur",
+      "title": "Un livre qu'il connaissait par cœur",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-jeu-symbolique-propre-a-cette-epoque",
+      "title": "Un jeu symbolique propre à cette époque",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-personnage-invente",
+      "title": "Un personnage inventé",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-cachette-aimee",
+      "title": "Une cachette aimée",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-coin-de-jeu-qui-a-change",
+      "title": "Un coin de jeu qui a changé",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-dessin-auquel-il-revenait",
+      "title": "Un dessin auquel il revenait",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-jouet-qui-a-traverse-plusieurs-annees",
+      "title": "Un jouet qui a traversé plusieurs années",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-collection-rangee-depuis",
+      "title": "Une collection rangée depuis",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-jeu-avec-un-ami-dont-il-se-souvient",
+      "title": "Un jeu avec un ami dont il se souvient",
+      "themeIds": [
+        "jeu"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-rituel-avec-grand-maman",
+      "title": "Un rituel avec grand-maman",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-rituel-avec-grand-papa",
+      "title": "Un rituel avec grand-papa",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-promenade-habituelle-avec-papa",
+      "title": "Une promenade habituelle avec papa",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-moment-habituel-avec-maman",
+      "title": "Un moment habituel avec maman",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-facon-d-attendre-au-retour-de-la-garderie",
+      "title": "Une façon d'attendre au retour de la garderie",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-ancienne-tradition-de-fete",
+      "title": "Une ancienne tradition de fête",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-repas-recurrent-d-autrefois",
+      "title": "Un repas récurrent d'autrefois",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-endroit-familial-qu-on-ne-frequente-plus",
+      "title": "Un endroit familial qu'on ne fréquente plus",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-activite-abandonnee-depuis",
+      "title": "Une activité abandonnée depuis",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-surnom-de-famille-disparu",
+      "title": "Un surnom de famille disparu",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-petit-trajet-qu-on-faisait-ensemble",
+      "title": "Un petit trajet qu'on faisait ensemble",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-maniere-particuliere-de-demander-de-l-attention",
+      "title": "Une manière particulière de demander de l'attention",
+      "themeIds": [
+        "famille"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-demandait-de-l-aide-pour-ses-chaussures",
+      "title": "Le temps où il demandait de l'aide pour ses chaussures",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-voulait-absolument-choisir-son-chandail",
+      "title": "Le temps où il voulait absolument choisir son chandail",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-on-lui-coupait-tous-ses-aliments",
+      "title": "Le temps où on lui coupait tous ses aliments",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-demandait-qu-on-fasse-une-action-avec-lui",
+      "title": "Le temps où il demandait qu'on fasse une action avec lui",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-attendait-qu-on-remplisse-son-sac",
+      "title": "Le temps où il attendait qu'on remplisse son sac",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-le-temps-ou-il-s-occupait-d-un-petit-rituel-qu-il-a-delaisse",
+      "title": "Le temps où il s'occupait d'un petit rituel qu'il a délaissé",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-la-derniere-fois-qu-on-a-utilise-un-objet-de-bebe-si-on-s-en-souvient",
+      "title": "La dernière fois qu'on a utilisé un objet de bébé si on s'en souvient",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-apprentissage-qui-a-remplace-une-facon-ancienne-de-faire",
+      "title": "Un apprentissage qui a remplacé une façon ancienne de faire",
+      "themeIds": [
+        "autonomie"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-sortie-habituelle-d-une-epoque",
+      "title": "Une sortie habituelle d'une époque",
+      "themeIds": [
+        "aventure"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-ancien-endroit-de-vacances",
+      "title": "Un ancien endroit de vacances",
+      "themeIds": [
+        "aventure"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-activite-saisonniere-de-petite-enfance",
+      "title": "Une activité saisonnière de petite enfance",
+      "themeIds": [
+        "aventure"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-trajet-qui-a-change",
+      "title": "Un trajet qui a changé",
+      "themeIds": [
+        "aventure"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-lieu-qu-il-aimait-explorer",
+      "title": "Un lieu qu'il aimait explorer",
+      "themeIds": [
+        "aventure"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-petite-tradition-de-camping",
+      "title": "Une petite tradition de camping",
+      "themeIds": [
+        "aventure"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-ancienne-reponse-a-la-question-du-metier-reve",
+      "title": "Une ancienne réponse à la question du métier rêvé",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-heros-favori-d-autrefois",
+      "title": "Un héros favori d'autrefois",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-dessin-anime-qui-lui-rappelait-une-periode",
+      "title": "Un dessin animé qui lui rappelait une période",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-couleur-dont-il-parlait-souvent",
+      "title": "Une couleur dont il parlait souvent",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-facon-de-celebrer-une-reussite",
+      "title": "Une façon de célébrer une réussite",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-petite-peur-qu-il-souhaite-raconter",
+      "title": "Une petite peur qu'il souhaite raconter",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-un-interet-qui-est-revenu-apres-une-pause",
+      "title": "Un intérêt qui est revenu après une pause",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-preference-devenue-differente",
+      "title": "Une préférence devenue différente",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-grande-idee-qui-l-a-accompagne",
+      "title": "Une grande idée qui l'a accompagné",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    },
+    {
+      "id": "df-une-facon-de-se-decrire-a-cet-age",
+      "title": "Une façon de se décrire à cet âge",
+      "themeIds": [
+        "identite"
+      ],
+      "kind": "derniere_fois",
+      "periodHints": [
+        "tout"
+      ],
+      "prompt": "Qu’est-ce qui te revient de cette époque? Tu peux raconter l’habitude sans dater sa fin.",
+      "certaintyOptions": [
+        "habitude_souvenir",
+        "derniere_fois_confirmee",
+        "fin_approximative",
+        "inconnue"
+      ],
+      "isOptional": true
+    }
+  ]
+}

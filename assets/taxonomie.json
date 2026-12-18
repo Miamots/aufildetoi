@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "themes": [
+    {
+      "id": "attente",
+      "label": "Avant toi et naissance"
+    },
+    {
+      "id": "corps",
+      "label": "Corps et motricité"
+    },
+    {
+      "id": "langage",
+      "label": "Mots, communication et liens"
+    },
+    {
+      "id": "quotidien",
+      "label": "Rituels, sommeil et quotidien"
+    },
+    {
+      "id": "alimentation",
+      "label": "Alimentation et découvertes"
+    },
+    {
+      "id": "autonomie",
+      "label": "Autonomie et participation"
+    },
+    {
+      "id": "jeu",
+      "label": "Jeux, intérêts et création"
+    },
+    {
+      "id": "apprentissages",
+      "label": "Apprentissages et école"
+    },
+    {
+      "id": "famille",
+      "label": "Famille et relations"
+    },
+    {
+      "id": "aventure",
+      "label": "Voyages et aventures"
+    },
+    {
+      "id": "sport",
+      "label": "Sports et plein air"
+    },
+    {
+      "id": "fetes",
+      "label": "Fêtes et traditions"
+    },
+    {
+      "id": "identite",
+      "label": "Identité, rêves et évolution"
+    },
+    {
+      "id": "numerique",
+      "label": "Technologie et projets"
+    },
+    {
+      "id": "vie",
+      "label": "Transitions et grands choix"
+    },
+    {
+      "id": "parents",
+      "label": "Devenir parents"
+    },
+    {
+      "id": "sensations",
+      "label": "Voix, sensations et petites traces"
+    }
+  ],
+  "periodHints": [
+    {
+      "id": "avant",
+      "label": "Avant ta naissance"
+    },
+    {
+      "id": "naissance",
+      "label": "Ta naissance"
+    },
+    {
+      "id": "bebe",
+      "label": "Tes débuts"
+    },
+    {
+      "id": "petite",
+      "label": "Petite enfance"
+    },
+    {
+      "id": "enfance",
+      "label": "Enfance"
+    },
+    {
+      "id": "ado",
+      "label": "Adolescence"
+    },
+    {
+      "id": "adulte",
+      "label": "Âge adulte"
+    },
+    {
+      "id": "tout",
+      "label": "À tout âge"
+    }
+  ],
+  "kinds": [
+    "anecdote",
+    "etape",
+    "derniere_fois",
+    "citation",
+    "lettre",
+    "portrait",
+    "capsule",
+    "journee",
+    "recit",
+    "creation",
+    "media",
+    "autre"
+  ],
+  "note": "Périodes indicatives pour retrouver, pas attentes développementales."
+}
